@@ -1,0 +1,779 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'clustTMB' ...
+** this is package 'clustTMB' version '0.1.0'
+** package 'clustTMB' successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: 'g++ (Alpine 15.2.0) 15.2.0'
+make[1]: Entering directory '/var/local/PKGS/CRAN/clustTMB/src'
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG  -I'/home/runner/R-patched/lib/RcppEigen/include' -I'/home/runner/R-patched/lib/TMB/include' -I/usr/local/include   -DTMBAD_FRAMEWORK  -DTMB_EIGEN_DISABLE_WARNINGS -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c clustTMB.cpp -o clustTMB.o
+clustTMB.cpp:128:12: error: reference to 'array' is ambiguous
+  128 | Type reNll(array<Type> reVec, vector<Type> parmVec, int reStruct, bool do_simulate = false){
+      |            ^~~~~
+In file included from /home/runner/R-patched/lib/TMB/include/tmbutils/tmbutils.hpp:20,
+                 from /home/runner/R-patched/lib/TMB/include/TMB.hpp:200,
+                 from clustTMB.cpp:2:
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+In file included from /home/runner/R-patched/lib/RcppEigen/include/Eigen/Core:194,
+                 from /home/runner/R-patched/lib/RcppEigen/include/Eigen/Dense:1,
+                 from /home/runner/R-patched/lib/TMB/include/TMB.hpp:92:
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:128:22: error: expected primary-expression before '>' token
+  128 | Type reNll(array<Type> reVec, vector<Type> parmVec, int reStruct, bool do_simulate = false){
+      |                      ^
+clustTMB.cpp:128:24: error: 'reVec' was not declared in this scope
+  128 | Type reNll(array<Type> reVec, vector<Type> parmVec, int reStruct, bool do_simulate = false){
+      |                        ^~~~~
+clustTMB.cpp:128:44: error: expected primary-expression before 'parmVec'
+  128 | Type reNll(array<Type> reVec, vector<Type> parmVec, int reStruct, bool do_simulate = false){
+      |                                            ^~~~~~~
+clustTMB.cpp:128:53: error: expected primary-expression before 'int'
+  128 | Type reNll(array<Type> reVec, vector<Type> parmVec, int reStruct, bool do_simulate = false){
+      |                                                     ^~~
+clustTMB.cpp:128:67: error: expected primary-expression before 'bool'
+  128 | Type reNll(array<Type> reVec, vector<Type> parmVec, int reStruct, bool do_simulate = false){
+      |                                                                   ^~~~
+clustTMB.cpp:128:92: error: expected ';' before '{' token
+  128 | Type reNll(array<Type> reVec, vector<Type> parmVec, int reStruct, bool do_simulate = false){
+      |                                                                                            ^
+      |                                                                                            ;
+clustTMB.cpp:159:12: error: reference to 'array' is ambiguous
+  159 | Type spNll(array<Type> reVec, vector<Type> parmVec, spde_aniso_t<Type> Spde, int reStruct, bool do_simulate = false){
+      |            ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:159:22: error: expected primary-expression before '>' token
+  159 | Type spNll(array<Type> reVec, vector<Type> parmVec, spde_aniso_t<Type> Spde, int reStruct, bool do_simulate = false){
+      |                      ^
+clustTMB.cpp:159:24: error: 'reVec' was not declared in this scope
+  159 | Type spNll(array<Type> reVec, vector<Type> parmVec, spde_aniso_t<Type> Spde, int reStruct, bool do_simulate = false){
+      |                        ^~~~~
+clustTMB.cpp:159:44: error: expected primary-expression before 'parmVec'
+  159 | Type spNll(array<Type> reVec, vector<Type> parmVec, spde_aniso_t<Type> Spde, int reStruct, bool do_simulate = false){
+      |                                            ^~~~~~~
+clustTMB.cpp:159:72: error: expected primary-expression before 'Spde'
+  159 | Type spNll(array<Type> reVec, vector<Type> parmVec, spde_aniso_t<Type> Spde, int reStruct, bool do_simulate = false){
+      |                                                                        ^~~~
+clustTMB.cpp:159:78: error: expected primary-expression before 'int'
+  159 | Type spNll(array<Type> reVec, vector<Type> parmVec, spde_aniso_t<Type> Spde, int reStruct, bool do_simulate = false){
+      |                                                                              ^~~
+clustTMB.cpp:159:92: error: expected primary-expression before 'bool'
+  159 | Type spNll(array<Type> reVec, vector<Type> parmVec, spde_aniso_t<Type> Spde, int reStruct, bool do_simulate = false){
+      |                                                                                            ^~~~
+clustTMB.cpp:159:117: error: expected ';' before '{' token
+  159 | Type spNll(array<Type> reVec, vector<Type> parmVec, spde_aniso_t<Type> Spde, int reStruct, bool do_simulate = false){
+      |                                                                                                                     ^
+      |                                                                                                                     ;
+clustTMB.cpp:298:1: error: reference to 'array' is ambiguous
+  298 | array<Type> rr_fun(array<Type> x, matrix<Type>l, int nj, int rrStruct){
+      | ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp: In member function 'Type objective_function<Type>::operator()()':
+clustTMB.cpp:476:20: error: missing template arguments before '(' token [-Wtemplate-body]
+  476 |     nll_re += spNll(Gamma_vg.col(g), spParmg, spde, reStruct(0,0), this->do_simulate);
+      |                    ^
+clustTMB.cpp:479:20: error: missing template arguments before '(' token [-Wtemplate-body]
+  479 |     nll_re += reNll(upsilon_tg.col(g), tParmg, reStruct(0,1), this->do_simulate);
+      |                    ^
+clustTMB.cpp:500:22: error: missing template arguments before '(' token [-Wtemplate-body]
+  500 |       nll_re += spNll((Omega_vfg.col(g)).col(f), spParmd, spde, reStruct(1,0), this->do_simulate);
+      |                      ^
+clustTMB.cpp:507:22: error: missing template arguments before '(' token [-Wtemplate-body]
+  507 |       nll_re += reNll((epsilon_tjg.col(g)).col(j), tParmd, reStruct(1,1), this->do_simulate);
+      |                      ^
+clustTMB.cpp:510:22: error: missing template arguments before '(' token [-Wtemplate-body]
+  510 |       nll_re += reNll((v_ifg.col(g)).col(j), ovParmd, reStruct(1,2), this->do_simulate);
+      |                      ^
+clustTMB.cpp:521:3: error: reference to 'array' is ambiguous [-Wtemplate-body]
+  521 |   array<Type> Omega_vjg(n_v, n_j, n_g);
+      |   ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:521:13: error: expected primary-expression before '>' token [-Wtemplate-body]
+  521 |   array<Type> Omega_vjg(n_v, n_j, n_g);
+      |             ^
+clustTMB.cpp:521:15: error: there are no arguments to 'Omega_vjg' that depend on a template parameter, so a declaration of 'Omega_vjg' must be available [-Wtemplate-body]
+  521 |   array<Type> Omega_vjg(n_v, n_j, n_g);
+      |               ^~~~~~~~~
+clustTMB.cpp:521:15: note: (if you use '-fpermissive', G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+clustTMB.cpp:522:3: error: reference to 'array' is ambiguous [-Wtemplate-body]
+  522 |   array<Type> Omega_ijg (n_i, n_j, n_g);
+      |   ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:522:13: error: expected primary-expression before '>' token [-Wtemplate-body]
+  522 |   array<Type> Omega_ijg (n_i, n_j, n_g);
+      |             ^
+clustTMB.cpp:522:15: error: there are no arguments to 'Omega_ijg' that depend on a template parameter, so a declaration of 'Omega_ijg' must be available [-Wtemplate-body]
+  522 |   array<Type> Omega_ijg (n_i, n_j, n_g);
+      |               ^~~~~~~~~
+clustTMB.cpp:523:3: error: 'Omega_ijg' was not declared in this scope; did you mean 'Omega_vfg'? [-Wtemplate-body]
+  523 |   Omega_ijg.setZero();
+      |   ^~~~~~~~~
+      |   Omega_vfg
+clustTMB.cpp:524:3: error: 'Omega_vjg' was not declared in this scope; did you mean 'Omega_vfg'? [-Wtemplate-body]
+  524 |   Omega_vjg = rr_fun(Omega_vfg, ld_sp, n_j, rrStruct(1));
+      |   ^~~~~~~~~
+      |   Omega_vfg
+clustTMB.cpp:536:3: error: reference to 'array' is ambiguous [-Wtemplate-body]
+  536 |   array<Type> v_ijg(n_i, n_j, n_g);
+      |   ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:536:13: error: expected primary-expression before '>' token [-Wtemplate-body]
+  536 |   array<Type> v_ijg(n_i, n_j, n_g);
+      |             ^
+clustTMB.cpp:536:15: error: there are no arguments to 'v_ijg' that depend on a template parameter, so a declaration of 'v_ijg' must be available [-Wtemplate-body]
+  536 |   array<Type> v_ijg(n_i, n_j, n_g);
+      |               ^~~~~
+clustTMB.cpp:537:3: error: 'v_ijg' was not declared in this scope; did you mean 'v_ifg'? [-Wtemplate-body]
+  537 |   v_ijg = rr_fun(v_ifg, ld_rand, n_j, rrStruct(0));
+      |   ^~~~~
+      |   v_ifg
+clustTMB.cpp:556:3: error: reference to 'array' is ambiguous [-Wtemplate-body]
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |   ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:556:13: error: expected primary-expression before '>' token [-Wtemplate-body]
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |             ^
+clustTMB.cpp:556:15: error: there are no arguments to 'etad' that depend on a template parameter, so a declaration of 'etad' must be available [-Wtemplate-body]
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |               ^~~~
+clustTMB.cpp:557:3: error: reference to 'array' is ambiguous [-Wtemplate-body]
+  557 |   array<Type> etapz(n_i, n_j, n_g);
+      |   ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:557:13: error: expected primary-expression before '>' token [-Wtemplate-body]
+  557 |   array<Type> etapz(n_i, n_j, n_g);
+      |             ^
+clustTMB.cpp:557:15: error: there are no arguments to 'etapz' that depend on a template parameter, so a declaration of 'etapz' must be available [-Wtemplate-body]
+  557 |   array<Type> etapz(n_i, n_j, n_g);
+      |               ^~~~~
+clustTMB.cpp:558:3: error: reference to 'array' is ambiguous [-Wtemplate-body]
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |   ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:558:13: error: expected primary-expression before '>' token [-Wtemplate-body]
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |             ^
+clustTMB.cpp:558:15: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ^~
+clustTMB.cpp:559:3: error: reference to 'array' is ambiguous [-Wtemplate-body]
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |   ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:559:13: error: expected primary-expression before '>' token [-Wtemplate-body]
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |             ^
+clustTMB.cpp:559:15: error: there are no arguments to 'pz' that depend on a template parameter, so a declaration of 'pz' must be available [-Wtemplate-body]
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ^~
+clustTMB.cpp:564:11: error: there are no arguments to 'etad' that depend on a template parameter, so a declaration of 'etad' must be available [-Wtemplate-body]
+  564 |           etad(i,j,g) += Xd(i,k) * betad(k,j,g);
+      |           ^~~~
+clustTMB.cpp:566:9: error: there are no arguments to 'etad' that depend on a template parameter, so a declaration of 'etad' must be available [-Wtemplate-body]
+  566 |         etad(i,j,g) += Omega_ijg(i,j,g) + epsilon_tjg(t(i),j,g) + v_ijg(i,j,g);
+      |         ^~~~
+clustTMB.cpp:569:13: error: there are no arguments to 'etapz' that depend on a template parameter, so a declaration of 'etapz' must be available [-Wtemplate-body]
+  569 |             etapz(i,j,g) += Xpz(i,m) * betapz(m,j,g);
+      |             ^~~~~
+clustTMB.cpp:572:9: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  572 |         mu(i,j,g) = inverse_linkfun(etad(i,j,g), link);
+      |         ^~
+clustTMB.cpp:572:37: error: there are no arguments to 'etad' that depend on a template parameter, so a declaration of 'etad' must be available [-Wtemplate-body]
+  572 |         mu(i,j,g) = inverse_linkfun(etad(i,j,g), link);
+      |                                     ^~~~
+clustTMB.cpp:573:9: error: there are no arguments to 'pz' that depend on a template parameter, so a declaration of 'pz' must be available [-Wtemplate-body]
+  573 |         pz(i,j,g) = invlogit(etapz(i,j,g));
+      |         ^~
+clustTMB.cpp:573:30: error: there are no arguments to 'etapz' that depend on a template parameter, so a declaration of 'etapz' must be available [-Wtemplate-body]
+  573 |         pz(i,j,g) = invlogit(etapz(i,j,g));
+      |                              ^~~~~
+clustTMB.cpp:593:3: error: reference to 'array' is ambiguous [-Wtemplate-body]
+  593 |   array<Type>Corr_mat_g(n_j,n_j,n_g);
+      |   ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:593:13: error: expected primary-expression before '>' token [-Wtemplate-body]
+  593 |   array<Type>Corr_mat_g(n_j,n_j,n_g);
+      |             ^
+clustTMB.cpp:593:14: error: there are no arguments to 'Corr_mat_g' that depend on a template parameter, so a declaration of 'Corr_mat_g' must be available [-Wtemplate-body]
+  593 |   array<Type>Corr_mat_g(n_j,n_j,n_g);
+      |              ^~~~~~~~~~
+clustTMB.cpp:594:3: error: 'Corr_mat_g' was not declared in this scope [-Wtemplate-body]
+  594 |   Corr_mat_g.setZero();
+      |   ^~~~~~~~~~
+clustTMB.cpp:606:46: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  606 |                 tmp_ll(i,g) += dnorm(Y(i,j), mu(i,j,g), sqrt(var(j,g)), true);
+      |                                              ^~
+clustTMB.cpp:622:39: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  622 |                residual(j) = Y(i,j) - mu(i,j,g);
+      |                                       ^~
+clustTMB.cpp:640:26: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  640 |                     s2 = mu(i,j,g) / var(j,g);
+      |                          ^~
+clustTMB.cpp:647:44: error: there are no arguments to 'pz' that depend on a template parameter, so a declaration of 'pz' must be available [-Wtemplate-body]
+  647 |                         tmp_ll(i,g) += log(pz(i,j,g));
+      |                                            ^~
+clustTMB.cpp:650:54: error: there are no arguments to 'pz' that depend on a template parameter, so a declaration of 'pz' must be available [-Wtemplate-body]
+  650 |                         tmp_ll(i,g) += log(Type(1) - pz(i,j,g)) + dgamma(Y(i,j), s1, s2, true);
+      |                                                      ^~
+clustTMB.cpp:675:40: error: there are no arguments to 'pz' that depend on a template parameter, so a declaration of 'pz' must be available [-Wtemplate-body]
+  675 |                     tmp_ll(i,g) += log(pz(i,j,g));
+      |                                        ^~
+clustTMB.cpp:678:50: error: there are no arguments to 'pz' that depend on a template parameter, so a declaration of 'pz' must be available [-Wtemplate-body]
+  678 |                     tmp_ll(i,g) += log(Type(1) - pz(i,j,g)) + dnorm(log(Y(i,j)), mu(i,j,g), sqrt(var(j,g)), true) - log(Y(i,j));
+      |                                                  ^~
+clustTMB.cpp:678:82: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  678 |                     tmp_ll(i,g) += log(Type(1) - pz(i,j,g)) + dnorm(log(Y(i,j)), mu(i,j,g), sqrt(var(j,g)), true) - log(Y(i,j));
+      |                                                                                  ^~
+clustTMB.cpp:681:53: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  681 |                   tmp_ll(i,g) += dnorm(log(Y(i,j)), mu(i,j,g), sqrt(var(j,g)), true) - log(Y(i,j));
+      |                                                     ^~
+clustTMB.cpp:698:42: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  698 |              residual(j) = log(Y(i,j)) - mu(i,j,g);
+      |                                          ^~
+clustTMB.cpp:721:26: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  721 |                     s1 = mu(i,j,g);
+      |                          ^~
+clustTMB.cpp:839:36: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  839 |                     Y(i,j) = rnorm(mu(i,j,g), sqrt(var(j,g)));
+      |                                    ^~
+clustTMB.cpp:851:43: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  851 |                     Y(i,j) = res_sim(j) + mu(i,j,g);
+      |                                           ^~
+clustTMB.cpp:863:40: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  863 |                     Y(i,j) = exp(rnorm(mu(i,j,g), sqrt(var(j,g))) );
+      |                                        ^~
+clustTMB.cpp:875:49: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  875 |                     Y(i,j) = exp ( res_sim(j) + mu(i,j,g) );
+      |                                                 ^~
+clustTMB.cpp:887:30: error: there are no arguments to 'mu' that depend on a template parameter, so a declaration of 'mu' must be available [-Wtemplate-body]
+  887 |                         s1 = mu(i,j,g);
+      |                              ^~
+clustTMB.cpp:902:53: error: there are no arguments to 'pz' that depend on a template parameter, so a declaration of 'pz' must be available [-Wtemplate-body]
+  902 |             Y(i,j) = Y(i,j)*rbinom(Type(1), Type(1)-pz(i,j,g));
+      |                                                     ^~
+clustTMB.cpp:941:5: error: reference to 'array' is ambiguous [-Wtemplate-body]
+  941 |     array<Type> Omega_xjg(n_x, n_j, n_g);
+      |     ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note: candidates are: 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+/home/runner/R-patched/lib/RcppEigen/include/Eigen/src/Core/util/EmulateArray.h:231:7: note:                 'template<class T, long unsigned int N> using Eigen::array = std::array<_Tp, _Nm>'
+  231 | using array = std::array<T, N>;
+      |       ^~~~~
+/home/runner/R-patched/lib/TMB/include/tmbutils/array.hpp:22:8: note:                 'template<class Type> struct tmbutils::array'
+   22 | struct array : Eigen::Map< Eigen::Array<Type,Eigen::Dynamic,1> >{
+      |        ^~~~~
+clustTMB.cpp:941:15: error: expected primary-expression before '>' token [-Wtemplate-body]
+  941 |     array<Type> Omega_xjg(n_x, n_j, n_g);
+      |               ^
+clustTMB.cpp:941:17: error: there are no arguments to 'Omega_xjg' that depend on a template parameter, so a declaration of 'Omega_xjg' must be available [-Wtemplate-body]
+  941 |     array<Type> Omega_xjg(n_x, n_j, n_g);
+      |                 ^~~~~~~~~
+clustTMB.cpp:950:7: error: 'Omega_xjg' was not declared in this scope; did you mean 'Omega_vfg'? [-Wtemplate-body]
+  950 |       Omega_xjg.col(g) = A_proj * tmp_omega2;
+      |       ^~~~~~~~~
+      |       Omega_vfg
+clustTMB.cpp:961:27: error: there are no arguments to 'Omega_xjg' that depend on a template parameter, so a declaration of 'Omega_xjg' must be available [-Wtemplate-body]
+  961 |         etad_pred(n,j) += Omega_xjg(n,j,Class_pred(n));
+      |                           ^~~~~~~~~
+In file included from /home/runner/R-patched/lib/TMB/include/TMB.hpp:183:
+clustTMB.cpp:984:11: error: 'mu' was not declared in this scope [-Wtemplate-body]
+  984 |   REPORT( mu );
+      |           ^~
+/home/runner/R-patched/build/include/Rinternals.h:357:36: note: in definition of macro 'PROTECT'
+  357 | #define PROTECT(s)      Rf_protect(s)
+      |                                    ^
+clustTMB.cpp:984:3: note: in expansion of macro 'REPORT'
+  984 |   REPORT( mu );
+      |   ^~~~~~
+clustTMB.cpp:985:11: error: 'etad' was not declared in this scope; did you mean 'etag'? [-Wtemplate-body]
+  985 |   REPORT( etad );
+      |           ^~~~
+/home/runner/R-patched/build/include/Rinternals.h:357:36: note: in definition of macro 'PROTECT'
+  357 | #define PROTECT(s)      Rf_protect(s)
+      |                                    ^
+clustTMB.cpp:985:3: note: in expansion of macro 'REPORT'
+  985 |   REPORT( etad );
+      |   ^~~~~~
+clustTMB.cpp: In instantiation of 'Type objective_function<Type>::operator()() [with Type = TMBad::global::ad_aug]':
+/home/runner/R-patched/lib/TMB/include/tmb_core.hpp:1291:6:   required from here
+ 1291 |     F(); // Run through user template (modifies reportvector)
+      |     ~^~
+clustTMB.cpp:521:24: error: 'Omega_vjg' was not declared in this scope; did you mean 'Omega_vfg'?
+  521 |   array<Type> Omega_vjg(n_v, n_j, n_g);
+      |               ~~~~~~~~~^~~~~~~~~~~~~~~
+      |               Omega_vfg
+clustTMB.cpp:522:25: error: 'Omega_ijg' was not declared in this scope; did you mean 'Omega_vfg'?
+  522 |   array<Type> Omega_ijg (n_i, n_j, n_g);
+      |               ~~~~~~~~~~^~~~~~~~~~~~~~~
+      |               Omega_vfg
+clustTMB.cpp:536:20: error: 'v_ijg' was not declared in this scope; did you mean 'v_ifg'?
+  536 |   array<Type> v_ijg(n_i, n_j, n_g);
+      |               ~~~~~^~~~~~~~~~~~~~~
+      |               v_ifg
+clustTMB.cpp:556:19: error: 'etad' was not declared in this scope; did you mean 'etag'?
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |               ~~~~^~~~~~~~~~~~~~~
+      |               etag
+clustTMB.cpp:557:20: error: 'etapz' was not declared in this scope; did you mean 'betapz'?
+  557 |   array<Type> etapz(n_i, n_j, n_g);
+      |               ~~~~~^~~~~~~~~~~~~~~
+      |               betapz
+clustTMB.cpp:558:17: error: 'mu' was not declared in this scope
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:559:17: error: 'pz' was not declared in this scope; did you mean 'pi'?
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+      |               pi
+clustTMB.cpp:564:15: error: 'etad' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  564 |           etad(i,j,g) += Xd(i,k) * betad(k,j,g);
+      |           ~~~~^~~~~~~
+clustTMB.cpp:556:19: note: 'etad' declared here, later in the translation unit
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |               ~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:566:13: error: 'etad' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  566 |         etad(i,j,g) += Omega_ijg(i,j,g) + epsilon_tjg(t(i),j,g) + v_ijg(i,j,g);
+      |         ~~~~^~~~~~~
+clustTMB.cpp:556:19: note: 'etad' declared here, later in the translation unit
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |               ~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:569:18: error: 'etapz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  569 |             etapz(i,j,g) += Xpz(i,m) * betapz(m,j,g);
+      |             ~~~~~^~~~~~~
+clustTMB.cpp:557:20: note: 'etapz' declared here, later in the translation unit
+  557 |   array<Type> etapz(n_i, n_j, n_g);
+      |               ~~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:572:11: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  572 |         mu(i,j,g) = inverse_linkfun(etad(i,j,g), link);
+      |         ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:572:41: error: 'etad' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  572 |         mu(i,j,g) = inverse_linkfun(etad(i,j,g), link);
+      |                                     ~~~~^~~~~~~
+clustTMB.cpp:556:19: note: 'etad' declared here, later in the translation unit
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |               ~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:573:11: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  573 |         pz(i,j,g) = invlogit(etapz(i,j,g));
+      |         ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:573:35: error: 'etapz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  573 |         pz(i,j,g) = invlogit(etapz(i,j,g));
+      |                              ~~~~~^~~~~~~
+clustTMB.cpp:557:20: note: 'etapz' declared here, later in the translation unit
+  557 |   array<Type> etapz(n_i, n_j, n_g);
+      |               ~~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:593:24: error: 'Corr_mat_g' was not declared in this scope
+  593 |   array<Type>Corr_mat_g(n_j,n_j,n_g);
+      |              ~~~~~~~~~~^~~~~~~~~~~~~
+clustTMB.cpp:606:48: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  606 |                 tmp_ll(i,g) += dnorm(Y(i,j), mu(i,j,g), sqrt(var(j,g)), true);
+      |                                              ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:622:41: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  622 |                residual(j) = Y(i,j) - mu(i,j,g);
+      |                                       ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:640:28: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  640 |                     s2 = mu(i,j,g) / var(j,g);
+      |                          ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:647:46: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  647 |                         tmp_ll(i,g) += log(pz(i,j,g));
+      |                                            ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:650:56: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  650 |                         tmp_ll(i,g) += log(Type(1) - pz(i,j,g)) + dgamma(Y(i,j), s1, s2, true);
+      |                                                      ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:675:42: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  675 |                     tmp_ll(i,g) += log(pz(i,j,g));
+      |                                        ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:678:52: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  678 |                     tmp_ll(i,g) += log(Type(1) - pz(i,j,g)) + dnorm(log(Y(i,j)), mu(i,j,g), sqrt(var(j,g)), true) - log(Y(i,j));
+      |                                                  ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:678:84: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  678 |                     tmp_ll(i,g) += log(Type(1) - pz(i,j,g)) + dnorm(log(Y(i,j)), mu(i,j,g), sqrt(var(j,g)), true) - log(Y(i,j));
+      |                                                                                  ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:681:55: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  681 |                   tmp_ll(i,g) += dnorm(log(Y(i,j)), mu(i,j,g), sqrt(var(j,g)), true) - log(Y(i,j));
+      |                                                     ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:698:44: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  698 |              residual(j) = log(Y(i,j)) - mu(i,j,g);
+      |                                          ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:721:28: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  721 |                     s1 = mu(i,j,g);
+      |                          ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:839:38: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  839 |                     Y(i,j) = rnorm(mu(i,j,g), sqrt(var(j,g)));
+      |                                    ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:851:45: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  851 |                     Y(i,j) = res_sim(j) + mu(i,j,g);
+      |                                           ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:863:42: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  863 |                     Y(i,j) = exp(rnorm(mu(i,j,g), sqrt(var(j,g))) );
+      |                                        ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:875:51: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  875 |                     Y(i,j) = exp ( res_sim(j) + mu(i,j,g) );
+      |                                                 ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:887:32: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  887 |                         s1 = mu(i,j,g);
+      |                              ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:902:55: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  902 |             Y(i,j) = Y(i,j)*rbinom(Type(1), Type(1)-pz(i,j,g));
+      |                                                     ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:941:26: error: 'Omega_xjg' was not declared in this scope; did you mean 'Omega_vfg'?
+  941 |     array<Type> Omega_xjg(n_x, n_j, n_g);
+      |                 ~~~~~~~~~^~~~~~~~~~~~~~~
+      |                 Omega_vfg
+clustTMB.cpp:961:36: error: 'Omega_xjg' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  961 |         etad_pred(n,j) += Omega_xjg(n,j,Class_pred(n));
+      |                           ~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+clustTMB.cpp:941:26: note: 'Omega_xjg' declared here, later in the translation unit
+  941 |     array<Type> Omega_xjg(n_x, n_j, n_g);
+      |                 ~~~~~~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp: In instantiation of 'Type objective_function<Type>::operator()() [with Type = double]':
+/home/runner/R-patched/lib/TMB/include/tmb_core.hpp:2045:7:   required from here
+ 2045 |       PROTECT( res = asSEXP( pf->operator()() ) );
+      |                              ~~~~~~~~~~~~~~^~
+clustTMB.cpp:521:24: error: 'Omega_vjg' was not declared in this scope; did you mean 'Omega_vfg'?
+  521 |   array<Type> Omega_vjg(n_v, n_j, n_g);
+      |               ~~~~~~~~~^~~~~~~~~~~~~~~
+      |               Omega_vfg
+clustTMB.cpp:522:25: error: 'Omega_ijg' was not declared in this scope; did you mean 'Omega_vfg'?
+  522 |   array<Type> Omega_ijg (n_i, n_j, n_g);
+      |               ~~~~~~~~~~^~~~~~~~~~~~~~~
+      |               Omega_vfg
+clustTMB.cpp:536:20: error: 'v_ijg' was not declared in this scope; did you mean 'v_ifg'?
+  536 |   array<Type> v_ijg(n_i, n_j, n_g);
+      |               ~~~~~^~~~~~~~~~~~~~~
+      |               v_ifg
+clustTMB.cpp:556:19: error: 'etad' was not declared in this scope; did you mean 'etag'?
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |               ~~~~^~~~~~~~~~~~~~~
+      |               etag
+clustTMB.cpp:557:20: error: 'etapz' was not declared in this scope; did you mean 'betapz'?
+  557 |   array<Type> etapz(n_i, n_j, n_g);
+      |               ~~~~~^~~~~~~~~~~~~~~
+      |               betapz
+clustTMB.cpp:558:17: error: 'mu' was not declared in this scope
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:559:17: error: 'pz' was not declared in this scope; did you mean 'pi'?
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+      |               pi
+clustTMB.cpp:564:15: error: 'etad' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  564 |           etad(i,j,g) += Xd(i,k) * betad(k,j,g);
+      |           ~~~~^~~~~~~
+clustTMB.cpp:556:19: note: 'etad' declared here, later in the translation unit
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |               ~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:566:13: error: 'etad' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  566 |         etad(i,j,g) += Omega_ijg(i,j,g) + epsilon_tjg(t(i),j,g) + v_ijg(i,j,g);
+      |         ~~~~^~~~~~~
+clustTMB.cpp:556:19: note: 'etad' declared here, later in the translation unit
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |               ~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:569:18: error: 'etapz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  569 |             etapz(i,j,g) += Xpz(i,m) * betapz(m,j,g);
+      |             ~~~~~^~~~~~~
+clustTMB.cpp:557:20: note: 'etapz' declared here, later in the translation unit
+  557 |   array<Type> etapz(n_i, n_j, n_g);
+      |               ~~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:572:11: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  572 |         mu(i,j,g) = inverse_linkfun(etad(i,j,g), link);
+      |         ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:572:41: error: 'etad' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  572 |         mu(i,j,g) = inverse_linkfun(etad(i,j,g), link);
+      |                                     ~~~~^~~~~~~
+clustTMB.cpp:556:19: note: 'etad' declared here, later in the translation unit
+  556 |   array<Type> etad(n_i, n_j, n_g);
+      |               ~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:573:11: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  573 |         pz(i,j,g) = invlogit(etapz(i,j,g));
+      |         ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:573:35: error: 'etapz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  573 |         pz(i,j,g) = invlogit(etapz(i,j,g));
+      |                              ~~~~~^~~~~~~
+clustTMB.cpp:557:20: note: 'etapz' declared here, later in the translation unit
+  557 |   array<Type> etapz(n_i, n_j, n_g);
+      |               ~~~~~^~~~~~~~~~~~~~~
+clustTMB.cpp:593:24: error: 'Corr_mat_g' was not declared in this scope
+  593 |   array<Type>Corr_mat_g(n_j,n_j,n_g);
+      |              ~~~~~~~~~~^~~~~~~~~~~~~
+clustTMB.cpp:606:48: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  606 |                 tmp_ll(i,g) += dnorm(Y(i,j), mu(i,j,g), sqrt(var(j,g)), true);
+      |                                              ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:622:41: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  622 |                residual(j) = Y(i,j) - mu(i,j,g);
+      |                                       ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:640:28: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  640 |                     s2 = mu(i,j,g) / var(j,g);
+      |                          ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:647:46: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  647 |                         tmp_ll(i,g) += log(pz(i,j,g));
+      |                                            ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:650:56: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  650 |                         tmp_ll(i,g) += log(Type(1) - pz(i,j,g)) + dgamma(Y(i,j), s1, s2, true);
+      |                                                      ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:675:42: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  675 |                     tmp_ll(i,g) += log(pz(i,j,g));
+      |                                        ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:678:52: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  678 |                     tmp_ll(i,g) += log(Type(1) - pz(i,j,g)) + dnorm(log(Y(i,j)), mu(i,j,g), sqrt(var(j,g)), true) - log(Y(i,j));
+      |                                                  ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:678:84: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  678 |                     tmp_ll(i,g) += log(Type(1) - pz(i,j,g)) + dnorm(log(Y(i,j)), mu(i,j,g), sqrt(var(j,g)), true) - log(Y(i,j));
+      |                                                                                  ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:681:55: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  681 |                   tmp_ll(i,g) += dnorm(log(Y(i,j)), mu(i,j,g), sqrt(var(j,g)), true) - log(Y(i,j));
+      |                                                     ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:698:44: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  698 |              residual(j) = log(Y(i,j)) - mu(i,j,g);
+      |                                          ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:721:28: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  721 |                     s1 = mu(i,j,g);
+      |                          ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:839:38: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  839 |                     Y(i,j) = rnorm(mu(i,j,g), sqrt(var(j,g)));
+      |                                    ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:851:45: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  851 |                     Y(i,j) = res_sim(j) + mu(i,j,g);
+      |                                           ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:863:42: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  863 |                     Y(i,j) = exp(rnorm(mu(i,j,g), sqrt(var(j,g))) );
+      |                                        ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:875:51: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  875 |                     Y(i,j) = exp ( res_sim(j) + mu(i,j,g) );
+      |                                                 ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:887:32: error: 'mu' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  887 |                         s1 = mu(i,j,g);
+      |                              ~~^~~~~~~
+clustTMB.cpp:558:17: note: 'mu' declared here, later in the translation unit
+  558 |   array<Type> mu(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:902:55: error: 'pz' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  902 |             Y(i,j) = Y(i,j)*rbinom(Type(1), Type(1)-pz(i,j,g));
+      |                                                     ~~^~~~~~~
+clustTMB.cpp:559:17: note: 'pz' declared here, later in the translation unit
+  559 |   array<Type> pz(n_i, n_j, n_g);
+      |               ~~^~~~~~~~~~~~~~~
+clustTMB.cpp:941:26: error: 'Omega_xjg' was not declared in this scope; did you mean 'Omega_vfg'?
+  941 |     array<Type> Omega_xjg(n_x, n_j, n_g);
+      |                 ~~~~~~~~~^~~~~~~~~~~~~~~
+      |                 Omega_vfg
+clustTMB.cpp:961:36: error: 'Omega_xjg' was not declared in this scope, and no declarations were found by argument-dependent lookup at the point of instantiation
+  961 |         etad_pred(n,j) += Omega_xjg(n,j,Class_pred(n));
+      |                           ~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+clustTMB.cpp:941:26: note: 'Omega_xjg' declared here, later in the translation unit
+  941 |     array<Type> Omega_xjg(n_x, n_j, n_g);
+      |                 ~~~~~~~~~^~~~~~~~~~~~~~~
+make[1]: *** [/home/runner/R-patched/build/etc/Makeconf:199: clustTMB.o] Error 1
+make[1]: Leaving directory '/var/local/PKGS/CRAN/clustTMB/src'
+make[1]: Entering directory '/var/local/PKGS/CRAN/clustTMB/src'
+make[1]: Leaving directory '/var/local/PKGS/CRAN/clustTMB/src'
+ERROR: compilation failed for package 'clustTMB'
+* removing '/home/runner/R-patched/lib/clustTMB'
+* restoring previous '/home/runner/R-patched/lib/clustTMB'
