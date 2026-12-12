@@ -1,0 +1,20 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'GTEs' ...
+** this is package 'GTEs' version '1.0.0'
+** package 'GTEs' successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: 'g++ (Alpine 15.2.0) 15.2.0'
+make[1]: Entering directory '/var/local/PKGS/CRAN/GTEs/src'
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG  -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/RcppEigen/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG  -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/RcppEigen/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c utils.cpp -o utils.o
+utils.cpp:10:14: error: 'MappedSparseMatrix' has not been declared in 'Eigen'
+   10 | using Eigen::MappedSparseMatrix;
+      |              ^~~~~~~~~~~~~~~~~~
+make[1]: *** [/home/runner/R-patched/build/etc/Makeconf:199: utils.o] Error 1
+make[1]: Leaving directory '/var/local/PKGS/CRAN/GTEs/src'
+make[1]: Entering directory '/var/local/PKGS/CRAN/GTEs/src'
+make[1]: Leaving directory '/var/local/PKGS/CRAN/GTEs/src'
+ERROR: compilation failed for package 'GTEs'
+* removing '/home/runner/R-patched/lib/GTEs'
+* restoring previous '/home/runner/R-patched/lib/GTEs'

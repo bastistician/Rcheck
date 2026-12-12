@@ -1,0 +1,95 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'eigentrail' ...
+** this is package 'eigentrail' version '0.2.2'
+** package 'eigentrail' successfully unpacked and MD5 sums checked
+** using staged installation
+Using cargo 1.96.1 (356927216 2026-06-26) (Alpine Linux Rust 1.96.1-r0) (/usr/bin/cargo)
+Using rustc 1.96.1 (31fca3adb 2026-06-26) (Alpine Linux Rust 1.96.1-r0) (/usr/bin/rustc)
+** libs
+using C compiler: 'gcc (Alpine 15.2.0) 15.2.0'
+make[1]: Entering directory '/var/local/PKGS/CRAN/eigentrail/src'
+gcc -I"/home/runner/R-patched/build/include" -DNDEBUG   -I/usr/local/include    -fpic  -O2 -mtune=native  -c entrypoint.c -o entrypoint.o
+cd rust && "/usr/bin/cargo" build --lib --release --locked --offline -j 2 -p eigentrail-r
+   Compiling version_check v0.9.5
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling autocfg v1.5.1
+   Compiling num-traits v0.2.19
+   Compiling bytemuck v1.25.2
+   Compiling nano-gemm-codegen v0.2.1
+   Compiling paste v1.0.15
+   Compiling num-complex v0.4.6
+   Compiling cfg-if v1.0.5
+   Compiling bitflags v2.13.2
+   Compiling libm v0.2.16
+   Compiling raw-cpuid v11.6.0
+   Compiling pulp v0.22.3
+   Compiling pulp-wasm-simd-flag v0.1.1
+   Compiling reborrow v0.5.5
+   Compiling dyn-stack-macros v0.1.3
+   Compiling dyn-stack v0.13.2
+   Compiling syn v2.0.119
+   Compiling once_cell v1.21.4
+   Compiling seq-macro v0.3.6
+   Compiling syn v1.0.109
+   Compiling gemm-common v0.19.0
+   Compiling generic-array v0.14.7
+   Compiling nano-gemm-core v0.2.1
+   Compiling typenum v1.20.1
+   Compiling libc v0.2.191
+   Compiling nano-gemm-f64 v0.2.1
+   Compiling nano-gemm-c64 v0.2.1
+   Compiling nano-gemm-f32 v0.2.1
+   Compiling nano-gemm-c32 v0.2.1
+   Compiling serde_core v1.0.228
+   Compiling defer v0.2.1
+   Compiling equator-macro v0.2.1
+   Compiling interpol v0.2.1
+   Compiling equator v0.2.2
+   Compiling num_cpus v1.17.0
+   Compiling private-gemm-x86 v0.1.22
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling gemm-c64 v0.19.0
+   Compiling gemm-c32 v0.19.0
+   Compiling gemm-f64 v0.19.0
+   Compiling gemm-f32 v0.19.0
+   Compiling qd v0.8.0
+   Compiling equator-macro v0.6.0
+   Compiling generativity v1.2.1
+   Compiling serde v1.0.228
+   Compiling serde_json v1.0.145
+   Compiling extendr-ffi v0.9.0
+   Compiling faer-traits v0.24.0
+   Compiling equator v0.6.0
+   Compiling gemm v0.19.0
+   Compiling digest v0.10.7
+   Compiling nano-gemm v0.2.2
+   Compiling serde_derive v1.0.228
+   Compiling forward_ref v1.0.0
+   Compiling ryu v1.0.23
+   Compiling cpufeatures v0.2.17
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling sha2 v0.10.9
+   Compiling inari v2.0.0 (/var/local/PKGS/CRAN/eigentrail/src/rust/backports/inari)
+   Compiling faer v0.24.4
+   Compiling syn v3.0.9
+   Compiling lazy_static v1.5.1
+   Compiling extendr-api v0.9.0
+   Compiling extendr-macros v0.9.0
+   Compiling readonly v0.2.14
+   Compiling eigentrail-core v0.2.2 (/var/local/PKGS/CRAN/eigentrail/src/rust/crates/eigentrail-core)
+   Compiling eigentrail-check v0.2.2 (/var/local/PKGS/CRAN/eigentrail/src/rust/crates/eigentrail-check)
+   Compiling eigentrail-r v0.2.2 (/var/local/PKGS/CRAN/eigentrail/src/rust/crates/eigentrail-r)
+    Finished `release` profile [optimized] target(s) in 7m 48s
+gcc -shared -O2 -mtune=native -fpic -L/usr/local/lib -o eigentrail.so entrypoint.o -L/var/local/PKGS/CRAN/eigentrail/src/rust/target/release -leigentrail_r -L/home/runner/R-patched/build/lib -lR -ldl -lpthread -lm -Wl,--exclude-libs,libeigentrail_r.a -Wl,--gc-sections
+/usr/lib/gcc/x86_64-alpine-linux-musl/15.2.0/../../../../x86_64-alpine-linux-musl/bin/ld: cannot find -lR: No such file or directory
+collect2: error: ld returned 1 exit status
+make[1]: *** [/home/runner/R-patched/build/share/make/shlib.mk:10: eigentrail.so] Error 1
+make[1]: Leaving directory '/var/local/PKGS/CRAN/eigentrail/src'
+make[1]: Entering directory '/var/local/PKGS/CRAN/eigentrail/src'
+make[1]: Leaving directory '/var/local/PKGS/CRAN/eigentrail/src'
+ERROR: compilation failed for package 'eigentrail'
+* removing '/home/runner/R-patched/lib/eigentrail'
