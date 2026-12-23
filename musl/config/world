@@ -62,6 +62,7 @@ mpfr-dev
 musl-dev
 nano
 netcdf-dev
+nodejs-dev
 openblas-dev
 openjdk21-jdk
 openmpi-dev
