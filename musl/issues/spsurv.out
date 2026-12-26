@@ -1,0 +1,99 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'spsurv' ...
+** this is package 'spsurv' version '1.1.1'
+** package 'spsurv' successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+specified C++17
+using C++ compiler: 'g++ (Alpine 15.2.0) 15.2.0'
+using C++17
+make[1]: Entering directory '/var/local/PKGS/CRAN/spsurv/src'
+
+
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG -I"../inst/include" -I"/home/runner/R-patched/lib/StanHeaders/include/src" -DBOOST_DISABLE_ASSERTS -DEIGEN_NO_DEBUG -DBOOST_MATH_OVERFLOW_ERROR_POLICY=errno_on_error -DUSE_STANC3 -D_HAS_AUTO_PTR_ETC=0 -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/RcppEigen/include' -I'/home/runner/R-patched/lib/RcppParallel/include' -I'/home/runner/R-patched/lib/rstan/include' -I'/home/runner/R-patched/lib/StanHeaders/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/home/runner/R-patched/lib/RcppParallel/include -I'/home/runner/R-patched/lib/RcppParallel/include' -D_REENTRANT -DSTAN_THREADS -DTBB_INTERFACE_NEW -DNEW_RSTAN   -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c RcppExports.cpp -o RcppExports.o
+
+
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG -I"../inst/include" -I"/home/runner/R-patched/lib/StanHeaders/include/src" -DBOOST_DISABLE_ASSERTS -DEIGEN_NO_DEBUG -DBOOST_MATH_OVERFLOW_ERROR_POLICY=errno_on_error -DUSE_STANC3 -D_HAS_AUTO_PTR_ETC=0 -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/RcppEigen/include' -I'/home/runner/R-patched/lib/RcppParallel/include' -I'/home/runner/R-patched/lib/rstan/include' -I'/home/runner/R-patched/lib/StanHeaders/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/home/runner/R-patched/lib/RcppParallel/include -I'/home/runner/R-patched/lib/RcppParallel/include' -D_REENTRANT -DSTAN_THREADS -DTBB_INTERFACE_NEW -DNEW_RSTAN   -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c stanExports_spbp.cc -o stanExports_spbp.o
+In file included from /home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:17,
+                 from /home/runner/R-patched/lib/BH/include/boost/shared_ptr.hpp:17,
+                 from /home/runner/R-patched/lib/BH/include/boost/date_time/time_clock.hpp:17,
+                 from /home/runner/R-patched/lib/BH/include/boost/date_time/posix_time/posix_time_types.hpp:10,
+                 from /home/runner/R-patched/lib/rstan/include/rstan/stan_fit.hpp:15,
+                 from /home/runner/R-patched/lib/rstan/include/rstan/rstaninc.hpp:4,
+                 from stanExports_spbp.h:23,
+                 from stanExports_spbp.cc:5:
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/detail/shared_count.hpp:294:33: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  294 |     explicit shared_count( std::auto_ptr<Y> & r ): pi_( new sp_counted_impl_p<Y>( r.get() ) )
+      |                                 ^~~~~~~~
+In file included from /usr/include/c++/15.2.0/memory:80,
+                 from /home/runner/R-patched/lib/RcppEigen/include/Eigen/Core:98,
+                 from /home/runner/R-patched/lib/RcppEigen/include/Eigen/Dense:1,
+                 from /home/runner/R-patched/lib/StanHeaders/include/stan/math/prim/fun/Eigen.hpp:32,
+                 from /home/runner/R-patched/lib/rstan/include/rstan/rstaninc.hpp:3:
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:354:31: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  354 |     explicit shared_ptr( std::auto_ptr<Y> & r ): px(r.get()), pn()
+      |                               ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:365:22: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  365 |     shared_ptr( std::auto_ptr<Y> && r ): px(r.get()), pn()
+      |                      ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:423:34: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  423 |     shared_ptr & operator=( std::auto_ptr<Y> & r )
+      |                                  ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:430:34: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  430 |     shared_ptr & operator=( std::auto_ptr<Y> && r )
+      |                                  ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp: In member function 'boost::shared_ptr<T>& boost::shared_ptr<T>::operator=(std::auto_ptr<_Up>&&)':
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:432:38: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  432 |         this_type( static_cast< std::auto_ptr<Y> && >( r ) ).swap( *this );
+      |                                      ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+In file included from /home/runner/R-patched/lib/BH/include/boost/fusion/functional/invocation/detail/that_ptr.hpp:13,
+                 from /home/runner/R-patched/lib/BH/include/boost/fusion/functional/invocation/invoke.hpp:52,
+                 from /home/runner/R-patched/lib/BH/include/boost/fusion/functional/adapter/fused.hpp:17,
+                 from /home/runner/R-patched/lib/BH/include/boost/fusion/functional/generation/make_fused.hpp:13,
+                 from /home/runner/R-patched/lib/BH/include/boost/fusion/include/make_fused.hpp:11,
+                 from /home/runner/R-patched/lib/BH/include/boost/numeric/odeint/util/resize.hpp:30,
+                 from /home/runner/R-patched/lib/BH/include/boost/numeric/odeint/util/state_wrapper.hpp:26,
+                 from /home/runner/R-patched/lib/BH/include/boost/numeric/odeint/util/ublas_wrapper.hpp:33,
+                 from /home/runner/R-patched/lib/BH/include/boost/numeric/odeint.hpp:25,
+                 from /home/runner/R-patched/lib/StanHeaders/include/stan/math/prim/functor/ode_rk45.hpp:9,
+                 from /home/runner/R-patched/lib/StanHeaders/include/stan/math/prim/functor/integrate_ode_rk45.hpp:6,
+                 from /home/runner/R-patched/lib/StanHeaders/include/stan/math/prim/functor.hpp:17,
+                 from /home/runner/R-patched/lib/StanHeaders/include/stan/math/prim.hpp:17,
+                 from /home/runner/R-patched/lib/StanHeaders/include/src/stan/io/dump.hpp:7,
+                 from /home/runner/R-patched/lib/rstan/include/rstan/stan_fit.hpp:43:
+/home/runner/R-patched/lib/BH/include/boost/get_pointer.hpp: At global scope:
+/home/runner/R-patched/lib/BH/include/boost/get_pointer.hpp:48:40: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+   48 | template<class T> T * get_pointer(std::auto_ptr<T> const& p)
+      |                                        ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+stanExports_spbp.h: In constructor 'model_spbp_namespace::model_spbp::model_spbp(stan::io::var_context&, unsigned int, std::ostream*)':
+stanExports_spbp.h:584:39: error: conversion from 'stan::rng_t' {aka 'boost::random::mixmax_engine<17, 36, 0>'} to non-scalar type 'boost::random::ecuyer1988' {aka 'boost::random::additive_combine_engine<boost::random::linear_congruential_engine<unsigned int, 40014, 0, 2147483563>, boost::random::linear_congruential_engine<unsigned int, 40692, 0, 2147483399> >'} requested
+  584 |       stan::services::util::create_rng(random_seed__, 0);
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+make[1]: *** [/home/runner/R-patched/build/etc/Makeconf:197: stanExports_spbp.o] Error 1
+make[1]: Leaving directory '/var/local/PKGS/CRAN/spsurv/src'
+make[1]: Entering directory '/var/local/PKGS/CRAN/spsurv/src'
+make[1]: Leaving directory '/var/local/PKGS/CRAN/spsurv/src'
+ERROR: compilation failed for package 'spsurv'
+* removing '/home/runner/R-patched/lib/spsurv'
+* restoring previous '/home/runner/R-patched/lib/spsurv'

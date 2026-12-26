@@ -1,0 +1,41 @@
+* installing to library '/home/runner/R-patched/lib'
+Warning: SystemRequirements specified C++11: support has been removed
+* installing *source* package 'cytolib' ...
+** this is package 'cytolib' version '2.26.0'
+** using staged installation
+checking for a sed that does not truncate output... /bin/sed
+'config' variable 'CXX11FLAGS' is defunct
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C++ compiler... yes
+checking whether g++ -std=gnu++20 accepts -g... yes
+checking how to run the C++ preprocessor... g++ -std=gnu++20 -E
+checking whether we are using the GNU C++ compiler... (cached) yes
+checking whether g++ -std=gnu++20 accepts -g... (cached) yes
+configure: Parsing cytolib version info ...
+configure: CYTOLIB_VERSION=2.26.0
+configure: creating ./config.status
+config.status: creating inst/include/cytolib/cytolibConfig.h
+config.status: creating src/Makevars
+** libs
+specified C++11
+using C++ compiler: 'g++ (Alpine 15.2.0) 15.2.0'
+make[1]: Entering directory '/var/local/PKGS/BIOC/cytolib/src'
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/RProtoBufLib/include' -I'/home/runner/R-patched/lib/Rhdf5lib/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c dummy.cpp -o dummy.o
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/RProtoBufLib/include' -I'/home/runner/R-patched/lib/Rhdf5lib/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c boost/libs/system/src/error_code.cpp -o boost/libs/system/src/error_code.o
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/RProtoBufLib/include' -I'/home/runner/R-patched/lib/Rhdf5lib/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c boost/libs/filesystem/src/codecvt_error_category.cpp -o boost/libs/filesystem/src/codecvt_error_category.o
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/RProtoBufLib/include' -I'/home/runner/R-patched/lib/Rhdf5lib/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c boost/libs/filesystem/src/directory.cpp -o boost/libs/filesystem/src/directory.o
+boost/libs/filesystem/src/directory.cpp:92:28: error: no declaration matches 'void boost::filesystem::directory_entry::refresh_impl(boost::system::error_code*) const'
+   92 | BOOST_FILESYSTEM_DECL void directory_entry::refresh_impl(system::error_code* ec) const
+      |                            ^~~~~~~~~~~~~~~
+compilation terminated due to -Wfatal-errors.
+make[1]: *** [/home/runner/R-patched/build/etc/Makeconf:199: boost/libs/filesystem/src/directory.o] Error 1
+make[1]: Leaving directory '/var/local/PKGS/BIOC/cytolib/src'
+make[1]: Entering directory '/var/local/PKGS/BIOC/cytolib/src'
+make[1]: Leaving directory '/var/local/PKGS/BIOC/cytolib/src'
+ERROR: compilation failed for package 'cytolib'
+* removing '/home/runner/R-patched/lib/cytolib'
+* restoring previous '/home/runner/R-patched/lib/cytolib'

@@ -1,0 +1,86 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'xrnet' ...
+** this is package 'xrnet' version '1.0.1'
+** package 'xrnet' successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: 'g++ (Alpine 15.2.0) 15.2.0'
+make[1]: Entering directory '/var/local/PKGS/CRAN/xrnet/src'
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG  -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/RcppEigen/include' -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/bigmemory/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG  -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/RcppEigen/include' -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/bigmemory/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c XrnetUtils.cpp -o XrnetUtils.o
+In file included from /home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:17,
+                 from /home/runner/R-patched/lib/BH/include/boost/shared_ptr.hpp:17,
+                 from /home/runner/R-patched/lib/bigmemory/include/bigmemory/BigMatrix.h:10,
+                 from /home/runner/R-patched/lib/bigmemory/include/bigmemory/MatrixAccessor.hpp:4,
+                 from XrnetUtils.cpp:2:
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/detail/shared_count.hpp:294:33: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  294 |     explicit shared_count( std::auto_ptr<Y> & r ): pi_( new sp_counted_impl_p<Y>( r.get() ) )
+      |                                 ^~~~~~~~
+In file included from /usr/include/c++/15.2.0/memory:80,
+                 from /home/runner/R-patched/lib/RcppEigen/include/Eigen/Core:98,
+                 from /home/runner/R-patched/lib/RcppEigen/include/Eigen/Dense:1,
+                 from /home/runner/R-patched/lib/RcppEigen/include/RcppEigenForward.h:28,
+                 from /home/runner/R-patched/lib/RcppEigen/include/RcppEigen.h:25,
+                 from XrnetUtils.h:4,
+                 from XrnetUtils.cpp:1:
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:354:31: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  354 |     explicit shared_ptr( std::auto_ptr<Y> & r ): px(r.get()), pn()
+      |                               ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:365:22: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  365 |     shared_ptr( std::auto_ptr<Y> && r ): px(r.get()), pn()
+      |                      ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:423:34: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  423 |     shared_ptr & operator=( std::auto_ptr<Y> & r )
+      |                                  ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:430:34: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  430 |     shared_ptr & operator=( std::auto_ptr<Y> && r )
+      |                                  ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp: In member function 'boost::shared_ptr<T>& boost::shared_ptr<T>::operator=(std::auto_ptr<_Up>&&)':
+/home/runner/R-patched/lib/BH/include/boost/smart_ptr/shared_ptr.hpp:432:38: warning: 'template<class> class std::auto_ptr' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  432 |         this_type( static_cast< std::auto_ptr<Y> && >( r ) ).swap( *this );
+      |                                      ^~~~~~~~
+/usr/include/c++/15.2.0/bits/unique_ptr.h:59:28: note: declared here
+   59 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+XrnetUtils.cpp: At global scope:
+XrnetUtils.cpp:5:16: error: 'MappedSparseMatrix' in namespace 'Eigen' does not name a template type; did you mean 'SparseMatrix'?
+    5 | typedef Eigen::MappedSparseMatrix<double> MapSpMat;
+      |                ^~~~~~~~~~~~~~~~~~
+      |                SparseMatrix
+XrnetUtils.cpp: In function 'Eigen::MatrixXd computeResponseRcpp(SEXP, const int&, Eigen::Map<Eigen::Matrix<double, -1, -1>, 0, Eigen::Stride<0, 0> >, Eigen::Map<Eigen::Matrix<double, -1, 1>, 0, Eigen::Stride<0, 0> >, Eigen::Map<Eigen::Matrix<double, -1, -1>, 0, Eigen::Stride<0, 0> >, Eigen::Map<Eigen::Matrix<double, -1, -1>, 0, Eigen::Stride<0, 0> >, const std::string&, const std::string&)':
+XrnetUtils.cpp:60:32: error: 'MapSpMat' was not declared in this scope; did you mean 'MapMat'?
+   60 |         return computeResponse<MapSpMat>(Rcpp::as<MapSpMat>(X), Fixed, beta0, betas, gammas, response_type, family);
+      |                                ^~~~~~~~
+      |                                MapMat
+XrnetUtils.cpp:60:60: error: no matching function for call to 'as<MapSpMat>(SEXPREC*&)'
+   60 |         return computeResponse<MapSpMat>(Rcpp::as<MapSpMat>(X), Fixed, beta0, betas, gammas, response_type, family);
+      |                                          ~~~~~~~~~~~~~~~~~~^~~
+XrnetUtils.cpp:60:60: note: there is 1 candidate
+In file included from /home/runner/R-patched/lib/Rcpp/include/RcppCommon.h:169,
+                 from /home/runner/R-patched/lib/RcppEigen/include/RcppEigenForward.h:26:
+/home/runner/R-patched/lib/Rcpp/include/Rcpp/as.h:150:29: note: candidate 1: 'template<class T> T Rcpp::as(SEXP)'
+  150 |     template <typename T> T as(SEXP x) {
+      |                             ^~
+/home/runner/R-patched/lib/Rcpp/include/Rcpp/as.h:150:29: note: template argument deduction/substitution failed:
+make[1]: *** [/home/runner/R-patched/build/etc/Makeconf:199: XrnetUtils.o] Error 1
+make[1]: Leaving directory '/var/local/PKGS/CRAN/xrnet/src'
+make[1]: Entering directory '/var/local/PKGS/CRAN/xrnet/src'
+make[1]: Leaving directory '/var/local/PKGS/CRAN/xrnet/src'
+ERROR: compilation failed for package 'xrnet'
+* removing '/home/runner/R-patched/lib/xrnet'
+* restoring previous '/home/runner/R-patched/lib/xrnet'

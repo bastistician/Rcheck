@@ -1,0 +1,23 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'WISP.data' ...
+** this is package 'WISP.data' version '1.0.0'
+** package 'WISP.data' successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Error: package or namespace load failed for 'WISP.data':
+ .onLoad failed in loadNamespace() for 'WISP.data', details:
+  call: NULL
+  error: name "Nephelometric Turbidity Unit" cannot be installed: udunits does not read it as this unit
+Error: loading failed
+Execution halted
+ERROR: loading failed
+* removing '/home/runner/R-patched/lib/WISP.data'
+* restoring previous '/home/runner/R-patched/lib/WISP.data'

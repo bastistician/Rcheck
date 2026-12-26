@@ -1,0 +1,22 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'dflimit' ...
+** this is package 'dflimit' version '0.4.0'
+** package 'dflimit' successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: 'gcc (Alpine 15.2.0) 15.2.0'
+using C++ compiler: 'g++ (Alpine 15.2.0) 15.2.0'
+make[1]: Entering directory '/var/local/PKGS/CRAN/dflimit/src'
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG -pthread -DDFL_QUIET  -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c Faddeeva.cc -o Faddeeva.o
+gcc -I"/home/runner/R-patched/build/include" -DNDEBUG -pthread -DDFL_QUIET  -I/usr/local/include    -fpic  -O2 -mtune=native  -c dfl_api.c -o dfl_api.o
+gcc -I"/home/runner/R-patched/build/include" -DNDEBUG -pthread -DDFL_QUIET  -I/usr/local/include    -fpic  -O2 -mtune=native  -c dfl_double.c -o dfl_double.o
+gcc -I"/home/runner/R-patched/build/include" -DNDEBUG -pthread -DDFL_QUIET  -I/usr/local/include    -fpic  -O2 -mtune=native  -c dfl_gen.c -o dfl_gen.o
+dfl_gen.c:191:27: error: the call requires 'ifunc', which is not supported by this target
+  191 | DFL_CLONES static cdouble ncG_vec(cdouble Y, cdouble a, cdouble b1, cdouble b2, double *E)
+      |                           ^~~~~~~
+make[1]: *** [/home/runner/R-patched/build/etc/Makeconf:190: dfl_gen.o] Error 1
+make[1]: Leaving directory '/var/local/PKGS/CRAN/dflimit/src'
+make[1]: Entering directory '/var/local/PKGS/CRAN/dflimit/src'
+make[1]: Leaving directory '/var/local/PKGS/CRAN/dflimit/src'
+ERROR: compilation failed for package 'dflimit'
+* removing '/home/runner/R-patched/lib/dflimit'

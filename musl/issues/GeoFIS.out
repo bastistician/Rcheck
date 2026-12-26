@@ -1,0 +1,35 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'GeoFIS' ...
+** this is package 'GeoFIS' version '1.1.1'
+** package 'GeoFIS' successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+specified C++17
+using C++ compiler: 'g++ (Alpine 15.2.0) 15.2.0'
+using C++17
+make[1]: Entering directory '/var/local/PKGS/CRAN/GeoFIS/src'
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG -I. -DBOOST_NO_AUTO_PTR -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_MP_DISABLE_DEPRECATE_03_WARNING -DBOOST_MATH_DISABLE_DEPRECATED_03_WARNING -DBOOST_DISABLE_ASSERTS -DBOOST_MATH_DISABLE_FLOAT128 -DCGAL_DISABLE_ROUNDING_MATH_CHECK=ON -DR_PACKAGE -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/FisPro/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG -I. -DBOOST_NO_AUTO_PTR -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_MP_DISABLE_DEPRECATE_03_WARNING -DBOOST_MATH_DISABLE_DEPRECATED_03_WARNING -DBOOST_DISABLE_ASSERTS -DBOOST_MATH_DISABLE_FLOAT128 -DCGAL_DISABLE_ROUNDING_MATH_CHECK=ON -DR_PACKAGE -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/FisPro/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c zoning_module.cpp -o zoning_module.o
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG -I. -DBOOST_NO_AUTO_PTR -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_MP_DISABLE_DEPRECATE_03_WARNING -DBOOST_MATH_DISABLE_DEPRECATED_03_WARNING -DBOOST_DISABLE_ASSERTS -DBOOST_MATH_DISABLE_FLOAT128 -DCGAL_DISABLE_ROUNDING_MATH_CHECK=ON -DR_PACKAGE -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/FisPro/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c zoning_wrapper.cpp -o zoning_wrapper.o
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG -I. -DBOOST_NO_AUTO_PTR -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_MP_DISABLE_DEPRECATE_03_WARNING -DBOOST_MATH_DISABLE_DEPRECATED_03_WARNING -DBOOST_DISABLE_ASSERTS -DBOOST_MATH_DISABLE_FLOAT128 -DCGAL_DISABLE_ROUNDING_MATH_CHECK=ON -DR_PACKAGE -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/FisPro/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c util/double/double.cpp -o util/double/double.o
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG -I. -DBOOST_NO_AUTO_PTR -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_MP_DISABLE_DEPRECATE_03_WARNING -DBOOST_MATH_DISABLE_DEPRECATED_03_WARNING -DBOOST_DISABLE_ASSERTS -DBOOST_MATH_DISABLE_FLOAT128 -DCGAL_DISABLE_ROUNDING_MATH_CHECK=ON -DR_PACKAGE -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/FisPro/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c util/double/boost_double_comparison.cpp -o util/double/boost_double_comparison.o
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG -I. -DBOOST_NO_AUTO_PTR -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_MP_DISABLE_DEPRECATE_03_WARNING -DBOOST_MATH_DISABLE_DEPRECATED_03_WARNING -DBOOST_DISABLE_ASSERTS -DBOOST_MATH_DISABLE_FLOAT128 -DCGAL_DISABLE_ROUNDING_MATH_CHECK=ON -DR_PACKAGE -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/FisPro/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c geofis/process/zoning/voronoi/voronoi_process_impl.cpp -o geofis/process/zoning/voronoi/voronoi_process_impl.o
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG -I. -DBOOST_NO_AUTO_PTR -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_MP_DISABLE_DEPRECATE_03_WARNING -DBOOST_MATH_DISABLE_DEPRECATED_03_WARNING -DBOOST_DISABLE_ASSERTS -DBOOST_MATH_DISABLE_FLOAT128 -DCGAL_DISABLE_ROUNDING_MATH_CHECK=ON -DR_PACKAGE -I'/home/runner/R-patched/lib/Rcpp/include' -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/FisPro/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c geofis/process/zoning/voronoi/voronoi_process.cpp -o geofis/process/zoning/voronoi/voronoi_process.o
+In file included from geofis/process/zoning/voronoi/voronoi_process.cpp:39:
+./geofis/process/zoning/voronoi/voronoi_process.hpp: In member function 'bool geofis::voronoi_process::is_implemented() const':
+./geofis/process/zoning/voronoi/voronoi_process.hpp:77:24: error: cannot convert 'const boost::movelib::unique_ptr<geofis::voronoi_process_impl>' to 'bool' in return
+   77 |                 return impl;
+      |                        ^~~~
+      |                        |
+      |                        const boost::movelib::unique_ptr<geofis::voronoi_process_impl>
+In file included from ./geofis/process/zoning/voronoi/voronoi_process.hpp:42:
+/home/runner/R-patched/lib/BH/include/boost/move/unique_ptr.hpp:910:63: note: explicit conversion function was not considered
+  910 |    BOOST_MOVE_FORCEINLINE BOOST_MOVE_CXX20_CONSTEXPR explicit operator bool() const BOOST_NOEXCEPT
+      |                                                               ^~~~~~~~
+make[1]: *** [/home/runner/R-patched/build/etc/Makeconf:199: geofis/process/zoning/voronoi/voronoi_process.o] Error 1
+make[1]: Leaving directory '/var/local/PKGS/CRAN/GeoFIS/src'
+make[1]: Entering directory '/var/local/PKGS/CRAN/GeoFIS/src'
+make[1]: Leaving directory '/var/local/PKGS/CRAN/GeoFIS/src'
+ERROR: compilation failed for package 'GeoFIS'
+* removing '/home/runner/R-patched/lib/GeoFIS'
+* restoring previous '/home/runner/R-patched/lib/GeoFIS'
