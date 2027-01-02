@@ -1,0 +1,15 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'gfer' ...
+** this is package 'gfer' version '0.1.12'
+** package 'gfer' successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Error: object '%>%' is not exported by 'namespace:rvest'
+Execution halted
+ERROR: lazy loading failed for package 'gfer'
+* removing '/home/runner/R-patched/lib/gfer'
+* restoring previous '/home/runner/R-patched/lib/gfer'

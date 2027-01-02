@@ -1,0 +1,157 @@
+* installing to library '/home/runner/R-patched/lib'
+Warning: SystemRequirements specified C++11: support has been removed
+* installing *source* package 'BiocParallel' ...
+** this is package 'BiocParallel' version '1.48.0'
+** using staged installation
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C++... yes
+checking whether g++ -std=gnu++20 accepts -g... yes
+checking for g++ -std=gnu++20 option to enable C++11 features... none needed
+checking for library containing shm_open... none required
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for sys/mman.h... yes
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+specified C++11
+using C++ compiler: 'g++ (Alpine 15.2.0) 15.2.0'
+make[1]: Entering directory '/var/local/PKGS/BIOC/BiocParallel/src'
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG -I"./" -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/cpp11/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c cpp11.cpp -o cpp11.o
+g++ -std=gnu++20 -I"/home/runner/R-patched/build/include" -DNDEBUG -I"./" -I'/home/runner/R-patched/lib/BH/include' -I'/home/runner/R-patched/lib/cpp11/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c ipcmutex.cpp -o ipcmutex.o
+In file included from ./boost_patch_1_87/interprocess/detail/managed_memory_impl.hpp:30,
+                 from boost_patch_1_87/interprocess/managed_shared_memory.hpp:25,
+                 from ipcmutex.cpp:14:
+./boost_patch_1_87/interprocess/segment_manager.hpp: In instantiation of 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::priv_anonymous_construct(Proxy, size_type, bool) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<boost::interprocess::interprocess_mutex, false>; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = boost::interprocess::interprocess_mutex; size_type = long unsigned int]':
+./boost_patch_1_87/interprocess/segment_manager.hpp:657:47:   required from 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::generic_construct(Proxy&, const CharType*, size_type, bool, bool) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<boost::interprocess::interprocess_mutex, false>; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = boost::interprocess::interprocess_mutex; size_type = long unsigned int]'
+  657 |          return this->priv_anonymous_construct(pr, num, dothrow);
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:157:40:   required from 'T* boost::interprocess::ipcdetail::named_proxy<SegmentManager, T, is_iterator>::operator()(Args&& ...) const [with Args = {}; SegmentManager = boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>; T = boost::interprocess::interprocess_mutex; bool is_iterator = false]'
+  157 |       return mp_mngr->generic_construct(ctor_obj, mp_name, m_num, m_find, m_dothrow);
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ipcmutex.cpp:35:64:   required from here
+   35 |         mtx = shm->find_or_construct<interprocess_mutex>("mtx")();
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+./boost_patch_1_87/interprocess/segment_manager.hpp:737:21: error: no matching function for call to 'boost::interprocess::ipcdetail::CtorArgN<boost::interprocess::interprocess_mutex, false>::construct_n(void*&, boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>::size_type&)'
+  737 |       pr.construct_n(ptr, num);
+      |       ~~~~~~~~~~~~~~^~~~~~~~~~
+./boost_patch_1_87/interprocess/segment_manager.hpp:737:21: note: there is 1 candidate
+In file included from ./boost_patch_1_87/interprocess/segment_manager.hpp:32:
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate 1: 'template<class SegmentManager> void boost::interprocess::ipcdetail::CtorArgN<T, is_iterator, Args>::construct_n(void*, SegmentManager*, std::size_t) [with T = boost::interprocess::interprocess_mutex; bool is_iterator = false; Args = {}]'
+   80 |    void construct_n(void *mem, SegmentManager *segment_manager, std::size_t num)
+      |         ^~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate expects 3 arguments, 2 provided
+./boost_patch_1_87/interprocess/segment_manager.hpp: In instantiation of 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::priv_generic_named_construct(Proxy, unsigned char, const CharT*, size_type, bool, bool, IndexType<boost::interprocess::ipcdetail::index_config<CharT, MemoryAlgorithm> >&) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<boost::interprocess::interprocess_mutex, false>; CharT = char; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = boost::interprocess::interprocess_mutex; size_type = long unsigned int]':
+./boost_patch_1_87/interprocess/segment_manager.hpp:661:13:   required from 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::generic_construct(Proxy&, const CharType*, size_type, bool, bool) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<boost::interprocess::interprocess_mutex, false>; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = boost::interprocess::interprocess_mutex; size_type = long unsigned int]'
+  660 |          return this->priv_generic_named_construct
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  661 |             (pr, unique_type, typeid(object_type).name(), num, try2find, dothrow, m_header.m_unique_index);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:157:40:   required from 'T* boost::interprocess::ipcdetail::named_proxy<SegmentManager, T, is_iterator>::operator()(Args&& ...) const [with Args = {}; SegmentManager = boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>; T = boost::interprocess::interprocess_mutex; bool is_iterator = false]'
+  157 |       return mp_mngr->generic_construct(ctor_obj, mp_name, m_num, m_find, m_dothrow);
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ipcmutex.cpp:35:64:   required from here
+   35 |         mtx = shm->find_or_construct<interprocess_mutex>("mtx")();
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+./boost_patch_1_87/interprocess/segment_manager.hpp:1112:21: error: no matching function for call to 'boost::interprocess::ipcdetail::CtorArgN<boost::interprocess::interprocess_mutex, false>::construct_n(void*&, boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>::size_type&)'
+ 1112 |       pr.construct_n(ptr, num);
+      |       ~~~~~~~~~~~~~~^~~~~~~~~~
+./boost_patch_1_87/interprocess/segment_manager.hpp:1112:21: note: there is 1 candidate
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate 1: 'template<class SegmentManager> void boost::interprocess::ipcdetail::CtorArgN<T, is_iterator, Args>::construct_n(void*, SegmentManager*, std::size_t) [with T = boost::interprocess::interprocess_mutex; bool is_iterator = false; Args = {}]'
+   80 |    void construct_n(void *mem, SegmentManager *segment_manager, std::size_t num)
+      |         ^~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate expects 3 arguments, 2 provided
+./boost_patch_1_87/interprocess/segment_manager.hpp: In instantiation of 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::priv_anonymous_construct(Proxy, size_type, bool) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<bool, false>; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = bool; size_type = long unsigned int]':
+./boost_patch_1_87/interprocess/segment_manager.hpp:657:47:   required from 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::generic_construct(Proxy&, const CharType*, size_type, bool, bool) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<bool, false>; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = bool; size_type = long unsigned int]'
+  657 |          return this->priv_anonymous_construct(pr, num, dothrow);
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:157:40:   required from 'T* boost::interprocess::ipcdetail::named_proxy<SegmentManager, T, is_iterator>::operator()(Args&& ...) const [with Args = {}; SegmentManager = boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>; T = bool; bool is_iterator = false]'
+  157 |       return mp_mngr->generic_construct(ctor_obj, mp_name, m_num, m_find, m_dothrow);
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ipcmutex.cpp:36:56:   required from here
+   36 |         locked = shm->find_or_construct<bool>("locked")();
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+./boost_patch_1_87/interprocess/segment_manager.hpp:737:21: error: no matching function for call to 'boost::interprocess::ipcdetail::CtorArgN<bool, false>::construct_n(void*&, boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>::size_type&)'
+  737 |       pr.construct_n(ptr, num);
+      |       ~~~~~~~~~~~~~~^~~~~~~~~~
+./boost_patch_1_87/interprocess/segment_manager.hpp:737:21: note: there is 1 candidate
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate 1: 'template<class SegmentManager> void boost::interprocess::ipcdetail::CtorArgN<T, is_iterator, Args>::construct_n(void*, SegmentManager*, std::size_t) [with T = bool; bool is_iterator = false; Args = {}]'
+   80 |    void construct_n(void *mem, SegmentManager *segment_manager, std::size_t num)
+      |         ^~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate expects 3 arguments, 2 provided
+./boost_patch_1_87/interprocess/segment_manager.hpp: In instantiation of 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::priv_generic_named_construct(Proxy, unsigned char, const CharT*, size_type, bool, bool, IndexType<boost::interprocess::ipcdetail::index_config<CharT, MemoryAlgorithm> >&) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<bool, false>; CharT = char; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = bool; size_type = long unsigned int]':
+./boost_patch_1_87/interprocess/segment_manager.hpp:661:13:   required from 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::generic_construct(Proxy&, const CharType*, size_type, bool, bool) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<bool, false>; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = bool; size_type = long unsigned int]'
+  660 |          return this->priv_generic_named_construct
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  661 |             (pr, unique_type, typeid(object_type).name(), num, try2find, dothrow, m_header.m_unique_index);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:157:40:   required from 'T* boost::interprocess::ipcdetail::named_proxy<SegmentManager, T, is_iterator>::operator()(Args&& ...) const [with Args = {}; SegmentManager = boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>; T = bool; bool is_iterator = false]'
+  157 |       return mp_mngr->generic_construct(ctor_obj, mp_name, m_num, m_find, m_dothrow);
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ipcmutex.cpp:36:56:   required from here
+   36 |         locked = shm->find_or_construct<bool>("locked")();
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+./boost_patch_1_87/interprocess/segment_manager.hpp:1112:21: error: no matching function for call to 'boost::interprocess::ipcdetail::CtorArgN<bool, false>::construct_n(void*&, boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>::size_type&)'
+ 1112 |       pr.construct_n(ptr, num);
+      |       ~~~~~~~~~~~~~~^~~~~~~~~~
+./boost_patch_1_87/interprocess/segment_manager.hpp:1112:21: note: there is 1 candidate
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate 1: 'template<class SegmentManager> void boost::interprocess::ipcdetail::CtorArgN<T, is_iterator, Args>::construct_n(void*, SegmentManager*, std::size_t) [with T = bool; bool is_iterator = false; Args = {}]'
+   80 |    void construct_n(void *mem, SegmentManager *segment_manager, std::size_t num)
+      |         ^~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate expects 3 arguments, 2 provided
+./boost_patch_1_87/interprocess/segment_manager.hpp: In instantiation of 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::priv_anonymous_construct(Proxy, size_type, bool) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<int, false>; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = int; size_type = long unsigned int]':
+./boost_patch_1_87/interprocess/segment_manager.hpp:657:47:   required from 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::generic_construct(Proxy&, const CharType*, size_type, bool, bool) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<int, false>; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = int; size_type = long unsigned int]'
+  657 |          return this->priv_anonymous_construct(pr, num, dothrow);
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:157:40:   required from 'T* boost::interprocess::ipcdetail::named_proxy<SegmentManager, T, is_iterator>::operator()(Args&& ...) const [with Args = {}; SegmentManager = boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>; T = int; bool is_iterator = false]'
+  157 |       return mp_mngr->generic_construct(ctor_obj, mp_name, m_num, m_find, m_dothrow);
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ipcmutex.cpp:76:45:   required from here
+   76 |         i = shm->find_or_construct<int>("i")();
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+./boost_patch_1_87/interprocess/segment_manager.hpp:737:21: error: no matching function for call to 'boost::interprocess::ipcdetail::CtorArgN<int, false>::construct_n(void*&, boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>::size_type&)'
+  737 |       pr.construct_n(ptr, num);
+      |       ~~~~~~~~~~~~~~^~~~~~~~~~
+./boost_patch_1_87/interprocess/segment_manager.hpp:737:21: note: there is 1 candidate
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate 1: 'template<class SegmentManager> void boost::interprocess::ipcdetail::CtorArgN<T, is_iterator, Args>::construct_n(void*, SegmentManager*, std::size_t) [with T = int; bool is_iterator = false; Args = {}]'
+   80 |    void construct_n(void *mem, SegmentManager *segment_manager, std::size_t num)
+      |         ^~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate expects 3 arguments, 2 provided
+./boost_patch_1_87/interprocess/segment_manager.hpp: In instantiation of 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::priv_generic_named_construct(Proxy, unsigned char, const CharT*, size_type, bool, bool, IndexType<boost::interprocess::ipcdetail::index_config<CharT, MemoryAlgorithm> >&) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<int, false>; CharT = char; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = int; size_type = long unsigned int]':
+./boost_patch_1_87/interprocess/segment_manager.hpp:661:13:   required from 'typename Proxy::object_type* boost::interprocess::segment_manager<CharType, MemoryAlgorithm, IndexType>::generic_construct(Proxy&, const CharType*, size_type, bool, bool) [with Proxy = boost::interprocess::ipcdetail::CtorArgN<int, false>; CharType = char; MemoryAlgorithm = boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>; IndexType = boost::interprocess::iset_index; typename Proxy::object_type = int; size_type = long unsigned int]'
+  660 |          return this->priv_generic_named_construct
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  661 |             (pr, unique_type, typeid(object_type).name(), num, try2find, dothrow, m_header.m_unique_index);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:157:40:   required from 'T* boost::interprocess::ipcdetail::named_proxy<SegmentManager, T, is_iterator>::operator()(Args&& ...) const [with Args = {}; SegmentManager = boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>; T = int; bool is_iterator = false]'
+  157 |       return mp_mngr->generic_construct(ctor_obj, mp_name, m_num, m_find, m_dothrow);
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ipcmutex.cpp:76:45:   required from here
+   76 |         i = shm->find_or_construct<int>("i")();
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+./boost_patch_1_87/interprocess/segment_manager.hpp:1112:21: error: no matching function for call to 'boost::interprocess::ipcdetail::CtorArgN<int, false>::construct_n(void*&, boost::interprocess::segment_manager<char, boost::interprocess::rbtree_best_fit<boost::interprocess::mutex_family>, boost::interprocess::iset_index>::size_type&)'
+ 1112 |       pr.construct_n(ptr, num);
+      |       ~~~~~~~~~~~~~~^~~~~~~~~~
+./boost_patch_1_87/interprocess/segment_manager.hpp:1112:21: note: there is 1 candidate
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate 1: 'template<class SegmentManager> void boost::interprocess::ipcdetail::CtorArgN<T, is_iterator, Args>::construct_n(void*, SegmentManager*, std::size_t) [with T = int; bool is_iterator = false; Args = {}]'
+   80 |    void construct_n(void *mem, SegmentManager *segment_manager, std::size_t num)
+      |         ^~~~~~~~~~~
+/home/runner/R-patched/lib/BH/include/boost/interprocess/detail/named_proxy.hpp:80:9: note: candidate expects 3 arguments, 2 provided
+make[1]: *** [/home/runner/R-patched/build/etc/Makeconf:199: ipcmutex.o] Error 1
+make[1]: Leaving directory '/var/local/PKGS/BIOC/BiocParallel/src'
+make[1]: Entering directory '/var/local/PKGS/BIOC/BiocParallel/src'
+make[1]: Leaving directory '/var/local/PKGS/BIOC/BiocParallel/src'
+ERROR: compilation failed for package 'BiocParallel'
+* removing '/home/runner/R-patched/lib/BiocParallel'
+* restoring previous '/home/runner/R-patched/lib/BiocParallel'

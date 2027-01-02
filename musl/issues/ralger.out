@@ -1,0 +1,13 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'ralger' ...
+** this is package 'ralger' version '2.3.0'
+** package 'ralger' successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Error: object '%>%' is not exported by 'namespace:rvest'
+Execution halted
+ERROR: lazy loading failed for package 'ralger'
+* removing '/home/runner/R-patched/lib/ralger'
+* restoring previous '/home/runner/R-patched/lib/ralger'

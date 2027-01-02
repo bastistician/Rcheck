@@ -1,0 +1,15 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'speaq' ...
+** this is package 'speaq' version '2.7.0'
+** package 'speaq' successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Error: object 'html_session' is not exported by 'namespace:rvest'
+Execution halted
+ERROR: lazy loading failed for package 'speaq'
+* removing '/home/runner/R-patched/lib/speaq'
+* restoring previous '/home/runner/R-patched/lib/speaq'

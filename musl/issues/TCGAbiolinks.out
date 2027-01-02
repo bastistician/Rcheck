@@ -1,0 +1,15 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'TCGAbiolinks' ...
+** this is package 'TCGAbiolinks' version '2.42.0'
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Error in get(n, ns) : object '%>%' not found
+Calls: <Anonymous> -> code2LazyLoadDB -> suppressPackageStartupMessages -> withCallingHandlers -> loadNamespace -> namespaceImportFrom -> get
+Execution halted
+ERROR: lazy loading failed for package 'TCGAbiolinks'
+* removing '/home/runner/R-patched/lib/TCGAbiolinks'
+* restoring previous '/home/runner/R-patched/lib/TCGAbiolinks'

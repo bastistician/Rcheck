@@ -1,0 +1,37 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'fdaPDE' ...
+** this is package 'fdaPDE' version '1.1-24'
+** package 'fdaPDE' successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+specified C++17
+using C compiler: 'gcc (Alpine 15.2.0) 15.2.0'
+using C++ compiler: 'g++ (Alpine 15.2.0) 15.2.0'
+using C++17
+make[1]: Entering directory '/var/local/PKGS/CRAN/fdaPDE/src'
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG  -I'/home/runner/R-patched/lib/RcppEigen/include' -I'/home/runner/R-patched/lib/Rcpp/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c Density_Estimation/Source/Rfun_Density_Estimation.cpp -o Density_Estimation/Source/Rfun_Density_Estimation.o
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG  -I'/home/runner/R-patched/lib/RcppEigen/include' -I'/home/runner/R-patched/lib/Rcpp/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c FE_Assemblers_Solvers/Source/FEM_Eval.cpp -o FE_Assemblers_Solvers/Source/FEM_Eval.o
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG  -I'/home/runner/R-patched/lib/RcppEigen/include' -I'/home/runner/R-patched/lib/Rcpp/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c FE_Assemblers_Solvers/Source/Integration.cpp -o FE_Assemblers_Solvers/Source/Integration.o
+g++ -std=gnu++17 -I"/home/runner/R-patched/build/include" -DNDEBUG  -I'/home/runner/R-patched/lib/RcppEigen/include' -I'/home/runner/R-patched/lib/Rcpp/include' -I/usr/local/include    -fpic  -O2 -mtune=native -Wno-ignored-attributes   -c FE_Assemblers_Solvers/Source/Kronecker_Product.cpp -o FE_Assemblers_Solvers/Source/Kronecker_Product.o
+FE_Assemblers_Solvers/Source/Kronecker_Product.cpp: In function 'SpMat kroneckerProduct(const SpMat&, const SpMat&)':
+FE_Assemblers_Solvers/Source/Kronecker_Product.cpp:103:16: error: 'MappedSparseMatrix' is not a member of 'Eigen'; did you mean 'SparseMatrix'?
+  103 |         Eigen::MappedSparseMatrix<Real, Eigen::ColMajor, UInt> ABM(ABr, ABc, ABnz, ABouter.data(), ABinner.data(), ABvalues.data());
+      |                ^~~~~~~~~~~~~~~~~~
+      |                SparseMatrix
+FE_Assemblers_Solvers/Source/Kronecker_Product.cpp:103:39: error: expected primary-expression before ',' token
+  103 |         Eigen::MappedSparseMatrix<Real, Eigen::ColMajor, UInt> ABM(ABr, ABc, ABnz, ABouter.data(), ABinner.data(), ABvalues.data());
+      |                                       ^
+FE_Assemblers_Solvers/Source/Kronecker_Product.cpp:103:62: error: expected primary-expression before '>' token
+  103 |         Eigen::MappedSparseMatrix<Real, Eigen::ColMajor, UInt> ABM(ABr, ABc, ABnz, ABouter.data(), ABinner.data(), ABvalues.data());
+      |                                                              ^
+FE_Assemblers_Solvers/Source/Kronecker_Product.cpp:103:64: error: 'ABM' was not declared in this scope; did you mean 'ABc'?
+  103 |         Eigen::MappedSparseMatrix<Real, Eigen::ColMajor, UInt> ABM(ABr, ABc, ABnz, ABouter.data(), ABinner.data(), ABvalues.data());
+      |                                                                ^~~
+      |                                                                ABc
+make[1]: *** [/home/runner/R-patched/build/etc/Makeconf:199: FE_Assemblers_Solvers/Source/Kronecker_Product.o] Error 1
+make[1]: Leaving directory '/var/local/PKGS/CRAN/fdaPDE/src'
+make[1]: Entering directory '/var/local/PKGS/CRAN/fdaPDE/src'
+make[1]: Leaving directory '/var/local/PKGS/CRAN/fdaPDE/src'
+ERROR: compilation failed for package 'fdaPDE'
+* removing '/home/runner/R-patched/lib/fdaPDE'
+* restoring previous '/home/runner/R-patched/lib/fdaPDE'

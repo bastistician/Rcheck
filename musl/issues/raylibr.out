@@ -1,0 +1,17 @@
+* installing to library '/home/runner/R-patched/lib'
+* installing *source* package 'raylibr' ...
+** this is package 'raylibr' version '6.0.7'
+** package 'raylibr' successfully unpacked and MD5 sums checked
+** using staged installation
+------------------------------------------------------------------------
+raylibr needs X11 and OpenGL development headers, but these are missing:
+  X11/extensions/Xrandr.h X11/extensions/Xinerama.h X11/Xcursor/Xcursor.h X11/extensions/XInput2.h GL/gl.h GL/glx.h
+
+Install them with, for example:
+  Debian/Ubuntu: sudo apt-get install libx11-dev libxrandr-dev libxinerama-dev
+                   libxcursor-dev libxi-dev libxext-dev libgl-dev
+  Fedora/RHEL:   sudo dnf install libX11-devel libXrandr-devel libXinerama-devel
+                   libXcursor-devel libXi-devel libXext-devel mesa-libGL-devel
+------------------------------------------------------------------------
+ERROR: configuration failed for package 'raylibr'
+* removing '/home/runner/R-patched/lib/raylibr'
